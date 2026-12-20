@@ -1,0 +1,8 @@
+body{
+   background-color: red;
+}
+.btn-solid {
+   border: 0px !important;
+   background-color: #ffffff;
+   color: black;
+}
